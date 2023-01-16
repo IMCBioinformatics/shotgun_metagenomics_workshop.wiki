@@ -19,10 +19,13 @@ Each day the workshop will start at 9:30 am with a 10 minute coffee break at 10:
 ## Quick login commands
 
 ### For mac user do type this on the terminal
-```ssh USERNAME@talc.ucalgary.ca```
 
-###For windows open putty
-type talc.ucalgary.ca for host 
+```
+ssh USERNAME@talc.ucalgary.ca
+```
+
+### For windows open putty
+type `talc.ucalgary.ca` for host 
 and then on the prompt enter USERNAME and then password.
 
 
